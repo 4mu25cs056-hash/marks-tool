@@ -1,6 +1,6 @@
 """Marks Tool - print a short report for a list of marks."""
 from config import load_env
-from stats import average, highest ,lowest,pass_count
+from stats import average, highest , lowest, pass_count
 ...
 pass_mark = int(settings["PASS_MARK"])
 print("Passed :", pass_count(MARKS, pass_mark), "of", len(MARKS))
